@@ -4,3 +4,4 @@
 - Le plan initial doit être relu par le groupe. Les journaux individuels, les retours critiques et les skills restent à réaliser personnellement par chaque étudiant.
 - Le dépôt public GitHub a été créé. L'utilisateur a demandé de répartir les commits et les envois dans le temps.
 - Une archive GTFS communautaire a été téléchargée localement. Son calendrier régulier s'étend du 31 mai au 30 juin 2026.
+- 26 décembre 2026 : Codex a rédigé le plan détaillé de l'import GTFS et de l'API, notamment les calendriers, exceptions et fréquences. Ce plan reste à relire par le groupe ; il ne constitue pas une fonctionnalité implémentée.
