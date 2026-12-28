@@ -6,3 +6,4 @@
 - Une archive GTFS communautaire a été téléchargée localement. Son calendrier régulier s'étend du 31 mai au 30 juin 2026.
 - 26 décembre 2026 : Codex a rédigé le plan détaillé de l'import GTFS et de l'API, notamment les calendriers, exceptions et fréquences. Ce plan reste à relire par le groupe ; il ne constitue pas une fonctionnalité implémentée.
 - 27 décembre 2026 : Codex a examiné l'archive GTFS locale et consigné ses volumes, quelques contrôles de références et une divergence entre dates de validité et exceptions. L'audit est partiel et le plan d'import reste à relire par le groupe.
+- 28 décembre 2026 : Codex a figé les versions des dépendances et corrigé le prérequis Node.js après vérification des contraintes de Vite et React Router. L'installation depuis le cache, le lint et la compilation ont été vérifiés. Le plan d'import reste à relire par le groupe.

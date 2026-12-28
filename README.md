@@ -6,7 +6,7 @@ Projet pédagogique d'exploration du réseau de Casablanca, à construire en Rea
 
 Cette version contient uniquement les fondations et une page de présentation : l'API, les données GTFS et les fonctionnalités décrites sur la page ne sont pas encore disponibles.
 
-Prérequis : Node.js 20.19 ou supérieur. Installer les dépendances avec `npm install`, puis lancer `npm run dev`. Vérifications : `npm run lint` et `npm run build`.
+Prérequis : Node.js 22.22 ou supérieur (requis par React Router) et npm. Installer les dépendances figées avec `npm ci`, puis lancer `npm run dev`. Vérifications : `npm run lint` et `npm run build`. Le fichier `package-lock.json` est versionné pour que les membres du groupe utilisent les mêmes versions de dépendances.
 
 ## Suite du projet
 
