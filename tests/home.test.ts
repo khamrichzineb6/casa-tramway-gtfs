@@ -1,15 +1,16 @@
 import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
-import { createElement } from 'react';
+import { createElement, type ComponentType } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { createServer } from 'vite';
+import { createServer, type ViteDevServer } from 'vite';
 
-let server;
-let html;
+let server: ViteDevServer | undefined;
+let html: string;
 
 before(async () => {
   server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'silent' });
-  const { default: App } = await server.ssrLoadModule('/src/App.tsx');
+  const module = await server.ssrLoadModule('/src/App.tsx');
+  const App = module.default as ComponentType;
   html = renderToStaticMarkup(createElement(App));
 });
 
